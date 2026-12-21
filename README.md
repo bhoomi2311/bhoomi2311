@@ -19,26 +19,19 @@
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-
-
-## My Projects
+## 📂 My Projects
 
 ### 📊 Cafe Sales Dashboard
 - Sales analysis using Excel.
 - Data cleaning and interactive dashboard.
 
+[View Project](https://github.com/bhoomi2311/Cafe-Sales-Dashboard)
+
 ### 🍫 Chocolate Sales Dashboard
 - Sales performance analysis using Power BI.
 - Data visualization and insights.
 
-### 🐍 Python Practice
-- Learning Python programming.
-- Practicing basic concepts and logic building.
-
-### 🗄️ SQL Practice
-- Learning SQL queries.
-- Practicing database operations.
-
+[View Project](https://github.com/bhoomi2311/Chocolate-Sales-Dashboard)
 ## Currently Learning
 - Advanced Python
 - SQL Queries
